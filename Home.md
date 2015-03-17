@@ -11,9 +11,8 @@ Features:
   * Modular GUI
 
 Screenshots:
-
-![http://cardreadergui.googlecode.com/svn/wiki/mykad.png](http://cardreadergui.googlecode.com/svn/wiki/mykad.png)
-![http://cardreadergui.googlecode.com/svn/wiki/touchngo.png](http://cardreadergui.googlecode.com/svn/wiki/touchngo.png)
-![http://cardreadergui.googlecode.com/svn/wiki/netscashcard.png](http://cardreadergui.googlecode.com/svn/wiki/netscashcard.png)
-![http://cardreadergui.googlecode.com/svn/wiki/emvcard.png](http://cardreadergui.googlecode.com/svn/wiki/emvcard.png)
-![http://cardreadergui.googlecode.com/svn/wiki/emvprops.png](http://cardreadergui.googlecode.com/svn/wiki/emvprops.png)
+![https://github.com/koochyrat/cardreadergui/blob/wiki/mykad.png](https://github.com/koochyrat/cardreadergui/blob/wiki/mykad.png)
+![https://github.com/koochyrat/cardreadergui/blob/wiki/touchngo.png](https://github.com/koochyrat/cardreadergui/blob/wiki/touchngo.png)
+![https://github.com/koochyrat/cardreadergui/blob/wiki/netscashcard.png](https://github.com/koochyrat/cardreadergui/blob/wiki/netscashcard.png)
+![https://github.com/koochyrat/cardreadergui/blob/wiki/emvcard.png](https://github.com/koochyrat/cardreadergui/blob/wiki/emvcard.png)
+![https://github.com/koochyrat/cardreadergui/blob/wiki/emvprops.png](https://github.com/koochyrat/cardreadergui/blob/wiki/emvprops.png)
